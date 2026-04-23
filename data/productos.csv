@@ -1,0 +1,31 @@
+ID,Nombre,Categoria,Precio,Stock,Descripcion,BeneficioClave,SegmentoObjetivo,Tipo,GarantiaMeses,Disponible
+P001,CRM Profesional,Software,1200,50,Plataforma CRM con seguimiento de leads y pipeline,Gestiona clientes y aumenta cierres,Medio/Alto,Software,12,Sí
+P002,Plataforma de Email Marketing,Software,500,120,Sistema de automatización de correos,Mejora conversiones con campañas programadas,Bajo/Medio,Software,6,Sí
+P003,ERP Comercial,Software,3000,20,Sistema de gestión empresarial integral,Unifica finanzas, ventas e inventario,Alto,Software,24,Sí
+P004,Servicio de Configuración,Servicio,800,30,Implementación y capacitación personalizada,Arranque rápido y sin errores para tu equipo,Medio/Alto,Servicio,0,Sí
+P005,App de Agenda,Software,450,100,Gestión de citas y recordatorios con notificaciones,Reduce ausencias y mejora atención,Bajo/Medio,Software,6,Sí
+P006,Sistema de Facturación,Software,650,80,Generación de facturas electrónicas y reportes,Agiliza procesos contables,Bajo/Medio,Software,12,Sí
+P007,CRM para PYMES,Software,900,60,CRM adaptable con paneles visuales,Fácil adopción y seguimiento de oportunidades,Medio,Software,12,Sí
+P008,Servicio Posventa Plus,Servicio,1200,25,Soporte técnico extendido y mantenimiento,Garantiza continuidad y satisfacción,Alto,Servicio,0,Sí
+P009,Solución de E-commerce,Software,1800,40,Tienda digital integrada con pagos y stock,Abre canal de ventas online de forma rápida,Medio,Software,12,Sí
+P010,Analytics Avanzado,Software,1500,35,Dashboard de métricas y recomendaciones,Decisiones basadas en datos,Alto,Software,12,Sí
+P011,Gestión de Inventario,Software,950,55,Control automático de stock y alertas,Reduce rupturas de inventario,Medio,Software,12,Sí
+P012,Software de Atención,Software,700,70,Chat y tickets para atención al cliente,Mejora satisfacción y tiempos de respuesta,Bajo/Medio,Software,6,Sí
+P013,Automatización de Ventas,Software,1350,45,Secuencias automáticas para cierres,Incrementa eficiencia de equipos comerciales,Alto,Software,12,Sí
+P014,Plataforma LMS,Software,1700,30,Gestión de cursos y alumnos,Optimiza formación y seguimiento educativo,Alto,Software,12,Sí
+P015,Control de Producción,Software,2100,20,Sistema para procesos productivos,Mejora eficiencia operativa,Alto,Software,24,Sí
+P016,Gestión de Eventos,Software,550,85,Organiza agendas, invitados y pagos,Facilita eventos profesionales,Bajo/Medio,Software,6,Sí
+P017,Herramienta de Lead Scoring,Software,1100,50,Prioriza prospectos según probabilidad de cierre,Optimiza tiempo comercial,Medio/Alto,Software,12,Sí
+P018,Plataforma de Pagos,Software,1300,40,Procesamiento de pagos seguro,Reduce fricción de compra,Medio/Alto,Software,12,Sí
+P019,Servicio de Onboarding,Servicio,950,30,Implementación guiada para nuevos clientes,Mejora adopción y reduce errores,Medio,Servicio,0,Sí
+P020,Solución IoT,Hardware,2500,18,Monitoreo remoto de activos,Mejora control y mantenimiento,Alto,Hardware,24,Sí
+P021,Tablet Corporativa,Hardware,650,70,Dispositivo para atención y ventas móviles,Portabilidad en campo,Bajo/Medio,Hardware,12,Sí
+P022,Equipo de Punto de Venta,Hardware,1800,25,Terminal con lector y software integrado,Velocidad en transacciones,Medio,Hardware,12,Sí
+P023,Servidor de Datos,Hardware,3200,15,Almacenamiento seguro y respaldo,Protege información crítica,Alto,Hardware,36,Sí
+P024,Accesorios de Oficina,Hardware,300,120,Kit de hardware para oficinas básicas,Completa espacio de trabajo,Bajo,Hardware,6,Sí
+P025,Paquete de Consultoría,Servicio,1450,20,Análisis estratégico y plan de ventas,Mejora resultados comerciales,Alto,Servicio,0,Sí
+P026,Software de Seguridad,Software,1400,45,Cifrado y control de acceso,Protege datos sensibles,Alto,Software,12,Sí
+P027,Gestor de Redes Sociales,Software,900,55,Programación y análisis de contenidos,Aumenta alcance de marcas,Bajo/Medio,Software,12,Sí
+P028,Plataforma de Reserva Online,Software,1000,60,Reservas y pagos integrados,Facilita ventas de servicios,Bajo/Medio,Software,12,Sí
+P029,Servicio de Actualización,Servicio,700,40,Actualizaciones periódicas de software,Mantiene sistema vigente,Medio,Servicio,0,Sí
+P030,Solución de Teletrabajo,Software,1600,30,Colaboración remota y videollamadas,Mejora productividad a distancia,Alto,Software,12,Sí

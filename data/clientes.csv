@@ -1,0 +1,31 @@
+Nombre,Telefono,Correo,Segmento,Industria,PresupuestoEstimado,AutoridadDecision,NecesidadPrincipal,TiempoCompra,Preferencias,EstadoInteres,CanalContacto,Observaciones
+Ana Torres,+34600123456,ana.torres@example.com,Alto,Comercio electrónico,12000,Decisor,Automatizar seguimiento de ventas,30 días,Integración con CRM,Caliente,Email,Busca demo avanzada
+Carlos Ruiz,+34600789123,carlos.ruiz@example.com,Medio,Servicios profesionales,8500,Influyente,Optimizar gestión de clientes,45 días,Soporte presencial,Tibio,WhatsApp,Prefiere soluciones modulares
+María López,+34600345678,maria.lopez@example.com,Bajo,Educación,3200,Usuario final,Reducir tiempos administrativos,60 días,Interfaz simple,Frío,Teléfono,Quiere presupuesto rápido
+Jorge Méndez,+34600567890,jorge.mendez@example.com,Alto,Manufactura,15000,Decisor,Implementar CRM completo,20 días,Integración ERP,Caliente,Email,Interesado en ROI
+Lucía Vega,+34600901234,lucia.vega@example.com,Medio,Hostelería,6700,Decisor,Mejorar experiencia de cliente,30 días,Soporte 24/7,Tibio,Chat,Presupuesto flexible
+Sofía Miranda,+34600111222,sofia.miranda@example.com,Bajo,Consultoría,4100,Influyente,Automatizar facturación,50 días,Plantillas personalizadas,Frío,Email,Valora rapidez
+Héctor Salas,+34600122334,hector.salas@example.com,Medio,Logística,9800,Decisor,Control de inventario,25 días,Alertas en tiempo real,Caliente,Teléfono,Busca integración móvil
+Sandra Cruz,+34600233445,sandra.cruz@example.com,Alto,Salud,13000,Decisor,Optimizar citas y agenda,15 días,Gestión paciente,Caliente,Email,Exige cumplimiento legal
+Iván Díaz,+34600344556,ivan.diaz@example.com,Medio,Turismo,7200,Influyente,Mejorar ventas online,35 días,Multicanal,Tibio,WhatsApp,Quiere análisis de datos
+Patricia Soto,+34600455667,patricia.soto@example.com,Bajo,Bienes raíces,5400,Usuario final,Digitalizar contratos,40 días,Seguridad,Frío,Chat,Prefiere plan mensual
+Miguel Álvarez,+34600566778,miguel.alvarez@example.com,Alto,Telecomunicaciones,17500,Decisor,Implementar gestión de leads,18 días,Automatización completa,Caliente,Email,Busca ROI inmediato
+Verónica Paredes,+34600677889,veronica.paredes@example.com,Medio,Distribución,8600,Influyente,Reducir ciclo de venta,28 días,Analítica avanzada,Tibio,WhatsApp,Quiere demo en vivo
+Eduardo Molina,+34600788990,eduardo.molina@example.com,Bajo,Arte y cultura,3100,Usuario final,Mejorar comunicación,50 días,Sencillez,Frío,Teléfono,Interés bajo
+Natalia Romero,+34600899001,natalia.romero@example.com,Alto,Servicios financieros,14200,Decisor,Automatizar seguimiento,22 días,Seguridad alta,Caliente,Email,Busca integración bancaria
+Pablo Herrera,+34600910112,pablo.herrera@example.com,Medio,Educación,7600,presidente,Mejorar experiencia alumnos,30 días,Personalización,Tibio,Chat,Quiere prueba gratis
+Elena Flores,+34601021223,elena.flores@example.com,Bajo,ONG,2800,Usuario final,Digitalizar procesos sencillos,55 días,Costos bajos,Frío,Email,Limitado presupuesto
+Raúl Pineda,+34601132334,raul.pineda@example.com,Alto,Construcción,14800,Decisor,Coordinar equipos remotos,20 días,Movilidad,Caliente,Teléfono,Interesado en servicio posventa
+Sandra Luna,+34601243445,sandra.luna@example.com,Medio,Comercio minorista,9200,Influyente,Mejorar atención en tienda,32 días,Reportes rápidos,Tibio,WhatsApp,Quiere aplicar promociones
+Fernando Castro,+34601354556,fernando.castro@example.com,Bajo,Transporte,4500,Usuario final,Control de rutas,60 días,Gestión sencilla,Frío,Email,Busca opciones básicas
+Laura Rojas,+34601465667,laura.rojas@example.com,Alto,Automoción,16300,Decisor,Digitalizar servicio técnico,18 días,Integración talleres,Caliente,Email,Espera propuesta a medida
+Daniel Ortiz,+34601576778,daniel.ortiz@example.com,Medio,Energía,8900,Influyente,Optimizar ventas B2B,34 días,CRM colaborativo,Tibio,Chat,Quiere estudios previos
+Carmen Reyes,+34601687889,carmen.reyes@example.com,Bajo,Alimentación,3900,Usuario final,Gestionar pedidos simples,48 días,Interfaz móvil,Frío,Teléfono,Prefiere paquete básico
+Javier Peña,+34601798990,javier.pena@example.com,Alto,Educación online,15800,Decisor,Escalar inscripción de alumnos,20 días,Integración LMS,Caliente,Email,Busca plan escalable
+María José Gil,+34601809001,maria.gil@example.com,Medio,Salud mental,7100,Influyente,Agendar citas y recordatorios,40 días,Notificaciones,Tibio,WhatsApp,Quiere soporte emocional
+Óscar Navarro,+34601910112,oscar.navarro@example.com,Bajo,Arte digital,3600,Usuario final,Vender servicios creativos,55 días,Portafolio integrado,Frío,Email,Interés de nicho
+Marta Salazar,+34602021223,marta.salazar@example.com,Alto,Servicios jurídicos,14900,Decisor,Mejorar gestión de casos,25 días,Confidencialidad,Caliente,Teléfono,Requiere firma digital
+Gonzalo Vega,+34602132334,gonzalo.vega@example.com,Medio,Finanzas,8200,Influyente,Automatizar pagos,30 días,Seguridad,Frío,Chat,Busca reducción de costos
+Claudia Ruiz,+34602243445,claudia.ruiz@example.com,Bajo,Eventos,4300,Usuario final,Organizar agendas,45 días,Recordatorios,Frío,Email,Presupuesto ajustado
+Álvaro Medina,+34602354556,alvaro.medina@example.com,Alto,Consultoría,13700,Decisor,Mejorar captación de clientes,19 días,Lead scoring,Caliente,WhatsApp,Quiere onboarding rápido
+Susana Peña,+34602465667,susana.pena@example.com,Medio,Publicidad,8800,Influyente,Gestionar campañas,29 días,Integración social,Tibio,Chat,Interés en métricas
